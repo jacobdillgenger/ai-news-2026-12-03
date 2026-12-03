@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **193** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **205** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:40 | 12 | [2026-12-03_1540.md](2026-12-03_1540.md) | CYREBRO AI Raises $25M Strategic Investment for Service-Provider Shift |
 | 15:11 | 13 | [2026-12-03_1511.md](2026-12-03_1511.md) | AlphaSense Closes $700M Revolving Credit Facility With $200M IPO Accordion |
 | 14:55 | 8 | [2026-12-03_1455.md](2026-12-03_1455.md) | Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption |
 | 14:32 | 8 | [2026-12-03_1432.md](2026-12-03_1432.md) | Elsevier Adds ADA Standards and Journals to ClinicalKey AI |
