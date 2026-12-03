@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **31** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **32** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:26 | 1 | [2026-12-03_0526.md](2026-12-03_0526.md) | Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live |
 | 04:59 | 2 | [2026-12-03_0459.md](2026-12-03_0459.md) | Les industriels européens sont invités à financer la conception de leurs propres puces d'… |
 | 04:39 | 1 | [2026-12-03_0439.md](2026-12-03_0439.md) | 2026: The Year India’s GCCs Evolved Into AICCs—and Shed ‘Back-Office’ Label Forever |
 | 04:17 | 4 | [2026-12-03_0417.md](2026-12-03_0417.md) | China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas |
