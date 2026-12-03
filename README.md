@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:21 | 1 | [2026-12-03_0221.md](2026-12-03_0221.md) | Automattic Buys Miles to Add an AI Design Agent for WordPress |
 | 01:59 | 1 | [2026-12-03_0159.md](2026-12-03_0159.md) | OpenAI Reaches SpaceX Agreement to Keep Models in Grok Build |
 | 01:41 | 4 | [2026-12-03_0141.md](2026-12-03_0141.md) | Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks |
 | 01:12 | 8 | [2026-12-03_0112.md](2026-12-03_0112.md) | New Human Rights Complaint Targets OpenAI’s Emissions |
