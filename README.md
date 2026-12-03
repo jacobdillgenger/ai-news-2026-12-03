@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **147** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **156** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:47 | 9 | [2026-12-03_1347.md](2026-12-03_1347.md) | Macron says refusing to hire young people because of AI is ‘stupidity’ |
 | 13:29 | 6 | [2026-12-03_1329.md](2026-12-03_1329.md) | KI-Manipulationen vor Gericht: Wie geht die Justiz damit um? |
 | 13:13 | 8 | [2026-12-03_1313.md](2026-12-03_1313.md) | Anthropic Now Wants to Solve India's Local Problems |
 | 12:55 | 7 | [2026-12-03_1255.md](2026-12-03_1255.md) | Unter 53.000 Dollar: Sorge um Verschlüsselung drückt Bitcoin auf Zweijahrestief |
