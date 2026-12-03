@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **31** digests · **120** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **32** digests · **126** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:31 | 6 | [2026-12-03_1231.md](2026-12-03_1231.md) | TSMC Races Ahead With 1.4nm as Samsung Bets Big on 2nm in AI Chip War |
 | 12:14 | 10 | [2026-12-03_1214.md](2026-12-03_1214.md) | AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify |
 | 11:46 | 9 | [2026-12-03_1146.md](2026-12-03_1146.md) | KI: Amerikaner schlagen Iran Datencenter für Angriffe vor |
 | 11:18 | 3 | [2026-12-03_1118.md](2026-12-03_1118.md) | Galbot Brings Embodied AI Robots to Table Tennis World Cup |
