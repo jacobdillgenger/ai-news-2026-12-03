@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **10** digests · **24** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **11** digests · **28** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:17 | 4 | [2026-12-03_0417.md](2026-12-03_0417.md) | China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas |
 | 03:25 | 1 | [2026-12-03_0325.md](2026-12-03_0325.md) | OpenAI reverses Cursor cutoff after new deal with SpaceX |
 | 03:08 | 1 | [2026-12-03_0308.md](2026-12-03_0308.md) | I tried ChatGPT’s new live events search to find a show in New York City |
 | 02:49 | 3 | [2026-12-03_0249.md](2026-12-03_0249.md) | Outset Raises $80M Series C to Expand Its Simulations Lab and Research |
