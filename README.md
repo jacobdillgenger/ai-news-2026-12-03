@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **57** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:27 | 5 | [2026-12-03_0727.md](2026-12-03_0727.md) | ‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to ad… |
 | 07:08 | 5 | [2026-12-03_0708.md](2026-12-03_0708.md) | Azim Premji's Investment Firm Goes Big on Hardware, AI With New $1.5 Bn Fund V |
 | 06:43 | 4 | [2026-12-03_0643.md](2026-12-03_0643.md) | 200 Мп, Leica, ISZ Zoom и 4K Dolby Vision при 60 к/с. Xiaomi впервые показала Xiaomi 18 |
 | 06:20 | 9 | [2026-12-03_0620.md](2026-12-03_0620.md) | Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth |
