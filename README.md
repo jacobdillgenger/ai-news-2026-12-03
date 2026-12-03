@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **15** digests · **34** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **16** digests · **43** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:20 | 9 | [2026-12-03_0620.md](2026-12-03_0620.md) | Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth |
 | 05:55 | 2 | [2026-12-03_0555.md](2026-12-03_0555.md) | Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter |
 | 05:26 | 1 | [2026-12-03_0526.md](2026-12-03_0526.md) | Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live |
 | 04:59 | 2 | [2026-12-03_0459.md](2026-12-03_0459.md) | Les industriels européens sont invités à financer la conception de leurs propres puces d'… |
