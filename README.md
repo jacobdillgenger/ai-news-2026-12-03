@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **52** digests · **323** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **53** digests · **334** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:21 | 11 | [2026-12-03_2021.md](2026-12-03_2021.md) | Google Releases MedGemma 2 for Clinical Tool Use and Edge Devices |
 | 19:59 | 13 | [2026-12-03_1959.md](2026-12-03_1959.md) | Tesla отказалась от разработки автомобильного чипа AI4.5 |
 | 19:31 | 12 | [2026-12-03_1931.md](2026-12-03_1931.md) | Tacit представил наушники для общения с ИИ без звука. Стартап открыл предзаказы за $499,… |
 | 19:04 | 12 | [2026-12-03_1904.md](2026-12-03_1904.md) | AI framework creates editable 3D visual effects from text prompts |
