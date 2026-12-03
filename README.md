@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **214** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **225** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:19 | 11 | [2026-12-03_1619.md](2026-12-03_1619.md) | KI-Kennzeichnung: Öffentlich-rechtliche und private Medien stellen Regeln auf |
 | 16:00 | 9 | [2026-12-03_1600.md](2026-12-03_1600.md) | The head of Zocdoc is preparing for a world without websites |
 | 15:40 | 12 | [2026-12-03_1540.md](2026-12-03_1540.md) | CYREBRO AI Raises $25M Strategic Investment for Service-Provider Shift |
 | 15:11 | 13 | [2026-12-03_1511.md](2026-12-03_1511.md) | AlphaSense Closes $700M Revolving Credit Facility With $200M IPO Accordion |
