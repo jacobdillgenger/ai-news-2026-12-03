@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **45** digests · **251** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **46** digests · **259** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:24 | 8 | [2026-12-03_1724.md](2026-12-03_1724.md) | Legitimate yesterday, fraudulent today: New AI model detects emerging risks |
 | 17:05 | 14 | [2026-12-03_1705.md](2026-12-03_1705.md) | Can AI promote peace as it becomes part of warfare? |
 | 16:44 | 12 | [2026-12-03_1644.md](2026-12-03_1644.md) | Is the UK government prepared for an AI attack? – podcast |
 | 16:19 | 11 | [2026-12-03_1619.md](2026-12-03_1619.md) | KI-Kennzeichnung: Öffentlich-rechtliche und private Medien stellen Regeln auf |
