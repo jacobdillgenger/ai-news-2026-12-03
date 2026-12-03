@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **141** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **147** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:29 | 6 | [2026-12-03_1329.md](2026-12-03_1329.md) | KI-Manipulationen vor Gericht: Wie geht die Justiz damit um? |
 | 13:13 | 8 | [2026-12-03_1313.md](2026-12-03_1313.md) | Anthropic Now Wants to Solve India's Local Problems |
 | 12:55 | 7 | [2026-12-03_1255.md](2026-12-03_1255.md) | Unter 53.000 Dollar: Sorge um Verschlüsselung drückt Bitcoin auf Zweijahrestief |
 | 12:31 | 6 | [2026-12-03_1231.md](2026-12-03_1231.md) | TSMC Races Ahead With 1.4nm as Samsung Bets Big on 2nm in AI Chip War |
