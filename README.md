@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **60** digests · **373** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **61** digests · **378** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:07 | 5 | [2026-12-03_2307.md](2026-12-03_2307.md) | Приватность покинула чат: новые ИИ-помощники в Apple Watch незаметно записывают разговоры… |
 | 22:49 | 6 | [2026-12-03_2249.md](2026-12-03_2249.md) | Why math proofs are becoming essential as AI-powered attacks shrink to seconds |
 | 22:30 | 1 | [2026-12-03_2230.md](2026-12-03_2230.md) | Cloudflare ускоряет переход на постквантовую защиту интернета — компания внедряет цифровы… |
 | 22:09 | 4 | [2026-12-03_2209.md](2026-12-03_2209.md) | Computer scientists create 'reinforcement learning' model to prevent network failures |
