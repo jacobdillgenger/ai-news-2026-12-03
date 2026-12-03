@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **56** digests · **358** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **57** digests · **362** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:52 | 4 | [2026-12-03_2152.md](2026-12-03_2152.md) | Voice brings AI agent orchestration closer to customers |
 | 21:29 | 10 | [2026-12-03_2129.md](2026-12-03_2129.md) | Ex-Mitarbeiter wirft Anthropic vor, OpenAI als Feindbild zu brauchen |
 | 21:00 | 7 | [2026-12-03_2100.md](2026-12-03_2100.md) | The most important indicator in AI hasn’t turned red yet |
 | 20:45 | 7 | [2026-12-03_2045.md](2026-12-03_2045.md) | Claude пишет уже 80 % кода для самой Anthropic — и вот почему это пугает создателей нейро… |
