@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **110** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **120** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:14 | 10 | [2026-12-03_1214.md](2026-12-03_1214.md) | AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify |
 | 11:46 | 9 | [2026-12-03_1146.md](2026-12-03_1146.md) | KI: Amerikaner schlagen Iran Datencenter für Angriffe vor |
 | 11:18 | 3 | [2026-12-03_1118.md](2026-12-03_1118.md) | Galbot Brings Embodied AI Robots to Table Tennis World Cup |
 | 11:01 | 3 | [2026-12-03_1101.md](2026-12-03_1101.md) | UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switc… |
