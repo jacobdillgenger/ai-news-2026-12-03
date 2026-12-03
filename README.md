@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **82** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **91** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:15 | 9 | [2026-12-03_1015.md](2026-12-03_1015.md) | Anthropic запустила Claude на Apple Watch, включая бесплатную версию |
 | 09:51 | 8 | [2026-12-03_0951.md](2026-12-03_0951.md) | NSA: US-Geheimdienst warnt vor »erheblicher Bedrohung für Kryptografie-Systeme« |
 | 09:27 | 6 | [2026-12-03_0927.md](2026-12-03_0927.md) | Более 2 тыс. голосов и перевод на 70 языков: Google запустила Gemini 4 Live и Gemini 4 Li… |
 | 09:02 | 2 | [2026-12-03_0902.md](2026-12-03_0902.md) | ИИ спутал планы японской Rapidus: массовый выпуск самых передовых 2-нм чипов отложили как… |
