@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **66** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **68** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:02 | 2 | [2026-12-03_0902.md](2026-12-03_0902.md) | ИИ спутал планы японской Rapidus: массовый выпуск самых передовых 2-нм чипов отложили как… |
 | 08:36 | 2 | [2026-12-03_0836.md](2026-12-03_0836.md) | Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India |
 | 08:14 | 3 | [2026-12-03_0814.md](2026-12-03_0814.md) | «Future of Jobs»: WEF: Bis 2032 weltweit 89 Millionen neue Jobs |
 | 07:54 | 4 | [2026-12-03_0754.md](2026-12-03_0754.md) | Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL |
