@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **348** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **358** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:29 | 10 | [2026-12-03_2129.md](2026-12-03_2129.md) | Ex-Mitarbeiter wirft Anthropic vor, OpenAI als Feindbild zu brauchen |
 | 21:00 | 7 | [2026-12-03_2100.md](2026-12-03_2100.md) | The most important indicator in AI hasn’t turned red yet |
 | 20:45 | 7 | [2026-12-03_2045.md](2026-12-03_2045.md) | Claude пишет уже 80 % кода для самой Anthropic — и вот почему это пугает создателей нейро… |
 | 20:21 | 11 | [2026-12-03_2021.md](2026-12-03_2021.md) | Google Releases MedGemma 2 for Clinical Tool Use and Edge Devices |
