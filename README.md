@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **51** digests · **310** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **52** digests · **323** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:59 | 13 | [2026-12-03_1959.md](2026-12-03_1959.md) | Tesla отказалась от разработки автомобильного чипа AI4.5 |
 | 19:31 | 12 | [2026-12-03_1931.md](2026-12-03_1931.md) | Tacit представил наушники для общения с ИИ без звука. Стартап открыл предзаказы за $499,… |
 | 19:04 | 12 | [2026-12-03_1904.md](2026-12-03_1904.md) | AI framework creates editable 3D visual effects from text prompts |
 | 18:34 | 11 | [2026-12-03_1834.md](2026-12-03_1834.md) | LinkedIn still has a ton of AI posts |
