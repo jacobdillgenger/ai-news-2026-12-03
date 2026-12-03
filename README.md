@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **7** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **8** digests · **22** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:49 | 3 | [2026-12-03_0249.md](2026-12-03_0249.md) | Outset Raises $80M Series C to Expand Its Simulations Lab and Research |
 | 02:21 | 1 | [2026-12-03_0221.md](2026-12-03_0221.md) | Automattic Buys Miles to Add an AI Design Agent for WordPress |
 | 01:59 | 1 | [2026-12-03_0159.md](2026-12-03_0159.md) | OpenAI Reaches SpaceX Agreement to Keep Models in Grok Build |
 | 01:41 | 4 | [2026-12-03_0141.md](2026-12-03_0141.md) | Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks |
