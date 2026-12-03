@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **49** digests · **286** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **50** digests · **298** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:04 | 12 | [2026-12-03_1904.md](2026-12-03_1904.md) | AI framework creates editable 3D visual effects from text prompts |
 | 18:34 | 11 | [2026-12-03_1834.md](2026-12-03_1834.md) | LinkedIn still has a ton of AI posts |
 | 18:08 | 9 | [2026-12-03_1808.md](2026-12-03_1808.md) | Clipto enables ChatGPT and Claude to search and analyze years of people’s meetings and vi… |
 | 17:51 | 7 | [2026-12-03_1751.md](2026-12-03_1751.md) | Deepfake detectors shed more light on AI forgeries |
