@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **266** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **275** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:08 | 9 | [2026-12-03_1808.md](2026-12-03_1808.md) | Clipto enables ChatGPT and Claude to search and analyze years of people’s meetings and vi… |
 | 17:51 | 7 | [2026-12-03_1751.md](2026-12-03_1751.md) | Deepfake detectors shed more light on AI forgeries |
 | 17:24 | 8 | [2026-12-03_1724.md](2026-12-03_1724.md) | Legitimate yesterday, fraudulent today: New AI model detects emerging risks |
 | 17:05 | 14 | [2026-12-03_1705.md](2026-12-03_1705.md) | Can AI promote peace as it becomes part of warfare? |
