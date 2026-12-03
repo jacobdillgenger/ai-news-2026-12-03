@@ -1,10 +1,11 @@
 # AI News · 3 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **28** digests · **98** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **29** digests · **101** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:18 | 3 | [2026-12-03_1118.md](2026-12-03_1118.md) | Galbot Brings Embodied AI Robots to Table Tennis World Cup |
 | 11:01 | 3 | [2026-12-03_1101.md](2026-12-03_1101.md) | UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switc… |
 | 10:36 | 4 | [2026-12-03_1036.md](2026-12-03_1036.md) | RAI: Autonomer Fahrradroboter bewältigt Mountainbike-Trail – fast |
 | 10:15 | 9 | [2026-12-03_1015.md](2026-12-03_1015.md) | Anthropic запустила Claude на Apple Watch, включая бесплатную версию |
